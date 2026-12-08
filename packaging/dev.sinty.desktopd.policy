@@ -6,7 +6,7 @@
   <vendor>Sinty</vendor>
   <action id="dev.sinty.login-screen">
     <description>Configure the login screen</description>
-    <message>Authentication is required to change the login screen settings</message>
+    <message>Authenticate to change the login screen settings</message>
     <defaults>
       <allow_any>auth_admin</allow_any>
       <allow_inactive>auth_admin</allow_inactive>
@@ -15,7 +15,7 @@
   </action>
   <action id="dev.sinty.fprint-driver">
     <description>Install a fingerprint reader driver</description>
-    <message>Authentication is required to install or remove a fingerprint reader driver</message>
+    <message>Authenticate to install or remove a fingerprint reader driver</message>
     <defaults>
       <allow_any>auth_admin</allow_any>
       <allow_inactive>auth_admin</allow_inactive>
@@ -24,7 +24,7 @@
   </action>
   <action id="dev.sinty.logs.read-kernel">
     <description>Read the kernel log</description>
-    <message>Authentication is required to read the kernel log</message>
+    <message>Authenticate to read the kernel log</message>
     <defaults>
       <allow_any>auth_admin</allow_any>
       <allow_inactive>auth_admin</allow_inactive>
