@@ -1,6 +1,6 @@
 # sinty-desktopd
 
-Writes the few system files the Singularity desktop changes on behalf of the
+Writes the few system files the Sinty desktop changes on behalf of the
 person using it, the login screen settings and fingerprint reader drivers, and
 reads the kernel log for the Logs app when the kernel restricts it. It
 starts on demand through D-Bus activation and runs no other program.
